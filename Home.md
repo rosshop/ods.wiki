@@ -1,1 +1,20 @@
-Welcome to the ods wiki!
+This is the Wiki for the open data structures project.  The main purpose of this wiki
+
+## Topic Requests
+
+If you have a request for a specific topic that you would like to see included in an upcoming version of the book, you can request it here.  Be sure to add your name (or even an an
+
+### List of requested topics
+* AVL trees - requested by [Pat Morin][patmorin], Zaojun Lu
+
+## Clarification Requests
+
+If you feel that some section of the book is not precise enough, or leaves too much to the reader, add a clarification request here.  Please be as specific as possible:
+
+* Amortized analysis of 2-4 trees - requested by [Pat Morin]
+
+## Errata
+
+If you would like to point out, and possibly correct, out an error in the book, you can do so here.  You should also consider [reporting an issue](https://github.com/patmorin/ods/issues/new).
+
+* Author's name is misspelled in the title page (example)
