@@ -2,7 +2,7 @@ This is the Wiki for the open data structures project.  This is the place to pro
 
 ## Topic Requests
 
-If you have a request for a specific topic that you would like to see included in an upcoming version of the book, you can request it here.  Be sure to add your name (or even an an
+If you have a request for a specific topic that you would like to see included in an upcoming version of the book, you can request it here.  Be sure to add your name so that the author has some idea of how popular this request is.
 
 ### List of requested topics
 * AVL trees - requested by [Pat Morin](https://github.com/patmorin/), Zaojun Lu
@@ -11,7 +11,7 @@ If you have a request for a specific topic that you would like to see included i
 
 If you feel that some section of the book is not precise enough, or leaves too much to the reader, add a clarification request here.  Please be as specific as possible:
 
-* Amortized analysis of 2-4 trees - requested by [Pat Morin]
+* Amortized analysis of 2-4 trees - requested by [Pat Morin](https://github.com/patmorin/)
 
 ## Errata
 
