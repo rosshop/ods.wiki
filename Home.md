@@ -5,7 +5,7 @@ This is the Wiki for the open data structures project.  The main purpose of this
 If you have a request for a specific topic that you would like to see included in an upcoming version of the book, you can request it here.  Be sure to add your name (or even an an
 
 ### List of requested topics
-* AVL trees - requested by [Pat Morin][patmorin], Zaojun Lu
+* AVL trees - requested by [Pat Morin](https://github.com/patmorin/), Zaojun Lu
 
 ## Clarification Requests
 
