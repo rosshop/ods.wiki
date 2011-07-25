@@ -1,4 +1,4 @@
-This is the Wiki for the open data structures project.  The main purpose of this wiki
+This is the Wiki for the open data structures project.  This is the place to provide feedback to the author on the book.
 
 ## Topic Requests
 
