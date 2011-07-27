@@ -6,6 +6,10 @@ If you have a request for a specific topic that you would like to see included i
 
 ### List of requested topics
 * AVL trees - requested by [Pat Morin](https://github.com/patmorin/), Zaojun Lu
+* Graham's scan as an application of stacks and deques - requested by [Pat Morin](https://github.com/patmorin/)
+* Plane sweep as an application of priority queues and dictionaries - requested by [Pat Morin](https://github.com/patmorin/)
+* Merge sort, quicksort, and heapsort, because of their relationship with Treaps and Heaps - requested by [Pat Morin](https://github.com/patmorin/)
+* Graph representations (adjacency matrix and adjacency list) - requested by [Pat Morin](https://github.com/patmorin/)
 
 ## Clarification Requests
 
@@ -15,6 +19,6 @@ If you feel that some section of the book is not precise enough, or leaves too m
 
 ## Errata
 
-If you would like to point out, and possibly correct, out an error in the book, you can do so here.  You should also consider [reporting an issue](https://github.com/patmorin/ods/issues/new).
+If you would like to point out, and possibly correct, an error in the book, you can do so here.  You should also consider [reporting an issue](https://github.com/patmorin/ods/issues/new).
 
 * Author's name is misspelled in the title page (example)
