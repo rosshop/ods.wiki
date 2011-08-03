@@ -10,6 +10,7 @@ If you have a request for a specific topic that you would like to see included i
 * Plane sweep as an application of priority queues and dictionaries - requested by [Pat Morin](https://github.com/patmorin/)
 * Merge sort, quicksort, and heapsort, because of their relationship with Treaps and Heaps - requested by [Pat Morin](https://github.com/patmorin/)
 * Graph representations (adjacency matrix and adjacency list) - requested by [Pat Morin](https://github.com/patmorin/)
+* Quadtrees and Kd-trees - requested by [Dan Minor](https://github.com/dminor)
 
 ## Clarification Requests
 
