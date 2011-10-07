@@ -24,3 +24,4 @@ If you feel that some section of the book is not precise enough, or leaves too m
 If you would like to point out, and possibly correct, an error in the book, you can do so here.  You should also consider [reporting an issue](https://github.com/patmorin/ods/issues/new).
 
 * Author's name is misspelled in the title page (example)
+* List implementations that support random access should implement the RandomAccess marker interface
