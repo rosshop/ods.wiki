@@ -9,7 +9,6 @@ If you have a request for a specific topic that you would like to see included i
 * Graham's scan as an application of stacks and deques - requested by [Pat Morin](https://github.com/patmorin/)
 * Plane sweep as an application of priority queues and dictionaries - requested by [Pat Morin](https://github.com/patmorin/)
 * Merge sort, quicksort, and heapsort, because of their relationship with Treaps and Heaps - requested by [Pat Morin](https://github.com/patmorin/)
-* Pagh, Pagh, and Ruzic's treatment of linear probing, along with tabulation hashing - requested by [Pat Morin](https://github.com/patmorin/)
 * Graph representations (adjacency matrix and adjacency list) - requested by [Pat Morin](https://github.com/patmorin/)
 * Quadtrees and Kd-trees - requested by [Dan Minor](https://github.com/dminor)
 
