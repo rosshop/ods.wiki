@@ -7,18 +7,20 @@ If you have a request for a specific topic that you would like to see included i
 ### List of requested topics
 * Graham's scan as an application of stacks and deques - requested by [Pat Morin](https://github.com/patmorin/)
 * Plane sweep as an application of priority queues and dictionaries - requested by [Pat Morin](https://github.com/patmorin/)
-* Graph representations (adjacency matrix and adjacency list) - requested by [Pat Morin](https://github.com/patmorin/)
-* Quadtrees and Kd-trees - requested by [Dan Minor](https://github.com/dminor)
+* Graph representations (adjacency matrix and adjacency list) - requested by [Pat Morin](https://github.com/patmorin/), Kevin Wortman
+* Quadtrees and Kd-trees - requested by [Dan Minor] (https://github.com/dminor)
+* Union-find structures - requested by Kevin Wortman
+* Bloom filters - requested by Kevin Wortman
 
 ## Clarification Requests
 
 If you feel that some section of the book is not precise enough, or leaves too much to the reader, add a clarification request here.  Please be as specific as possible:
 
-* Amortized analysis of 2-4 trees - requested by [Pat Morin](https://github.com/patmorin/)
+* Implementation of AVL trees (example) - requested by [Pat Morin](https://github.com/patmorin/)
 
 ## Errata
 
 If you would like to point out, and possibly correct, an error in the book, you can do so here.  You should also consider [reporting an issue](https://github.com/patmorin/ods/issues/new).
 
 * Author's name is misspelled in the title page (example)
-* List implementations that support random access should implement the RandomAccess marker interface
+* List implementations that support random access should implement the RandomAccess marker interface (Java version)
