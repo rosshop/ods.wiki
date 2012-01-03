@@ -4,7 +4,6 @@ This is the Wiki for the open data structures project.  This is the place to pro
 
 If you have a request for a specific topic that you would like to see included in an upcoming version of the book, you can request it here.  Be sure to add your name so that the author has some idea of how popular this request is.
 
-### List of requested topics
 * Graham's scan as an application of stacks and deques - requested by [Pat Morin](https://github.com/patmorin/)
 * Plane sweep as an application of priority queues and dictionaries - requested by [Pat Morin](https://github.com/patmorin/)
 * Graph representations (adjacency matrix and adjacency list) - requested by [Pat Morin](https://github.com/patmorin/), Kevin Wortman
@@ -17,6 +16,7 @@ If you have a request for a specific topic that you would like to see included i
 If you feel that some section of the book is not precise enough, or leaves too much to the reader, add a clarification request here.  Please be as specific as possible:
 
 * Implementation of AVL trees (example) - requested by [Pat Morin](https://github.com/patmorin/)
+* Add discussion of implementation choices for binary trees (storing children as arrays, parent pointers versus recursion, and so on) - requested by [Nima Hoda](https://github.com/nhoda/)
 
 ## Errata
 
