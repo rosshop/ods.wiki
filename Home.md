@@ -1,4 +1,4 @@
-This is the Wiki for the open data structures project.  This is the place to provide feedback to the author on the book.
+This is the Wiki for the open data structures project. It currently acts mainly as a to-do list for future editions of the book.
 
 ## Topic Requests
 
