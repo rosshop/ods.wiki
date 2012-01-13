@@ -6,7 +6,6 @@ If you have a request for a specific topic that you would like to see included i
 
 * Graham's scan as an application of stacks and deques - requested by [Pat Morin](https://github.com/patmorin/)
 * Plane sweep as an application of priority queues and dictionaries - requested by [Pat Morin](https://github.com/patmorin/)
-* Graph representations (adjacency matrix and adjacency list) - requested by [Pat Morin](https://github.com/patmorin/) and Kevin Wortman
 * Quadtrees and Kd-trees - requested by [Dan Minor] (https://github.com/dminor) and [Darcy Quesnel] (https://github.com/dlq)
 * Union-find structures - requested by Kevin Wortman
 * Bloom filters - requested by Kevin Wortman
