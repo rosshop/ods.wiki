@@ -15,8 +15,6 @@ If you have a request for a specific topic that you would like to see included i
 If you feel that some section of the book is not precise enough, or leaves too much to the reader, add a clarification request here.  Please be as specific as possible:
 
 * Implementation of AVL trees (example) - requested by [Pat Morin](https://github.com/patmorin/)
-* Add discussion of implementation choices for binary trees (storing children as arrays, parent pointers versus recursion, and so on) - requested by [Nima Hoda](https://github.com/nhoda/)
-[This  has been partly addressed by addition of a chapter that includes binary tries (where children are stored in an array indexed by 0 and 1).]
 
 ## Errata
 
