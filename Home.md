@@ -1,5 +1,50 @@
 This is the Wiki for the open data structures project. It currently acts mainly as a to-do list for future editions of the book.
 
+## Advanced Topics
+
+The following is a list of advanced topics I would like to include in Part II of the book
+
+* Biased search trees
+    * Entropy and the entropy lower bound
+    * Mehlhorn's construction
+    * Biased treaps
+    * Big literature review section
+
+* Splay trees
+    * Access lemma
+    * Uniform access theorem
+    * Static tree optimality result
+        * Uniform access theorem
+        * Static optimality theorem
+        * Static finger theorem
+    * Working-set theorem
+
+* Data structures for strings
+    * Null-terminated versus pointer/length representation
+    * Ropes/cords
+    * Tries
+    * PATRICIA trees
+    * Suffix trees
+    * Suffix arrays
+        * Karkainnen and Sanders O(n) time construction algorithm
+        * Kasai et al's O(n) LCP array construction algorithm
+    * Linear-time construction of suffix trees
+    * Ternary trees and string quicksort
+
+* Fractional cascading
+    * Iterated search
+    * Application: Half-plane range searching
+
+* Persistence
+    * Path copying (with treaps as an example)
+    * Persistent graphs
+    * Application: Planar point location
+
+* Multidimensional searching
+    * k-d trees
+    * Range trees
+    * Quad trees
+
 ## Topic Requests
 
 If you have a request for a specific topic that you would like to see included in an upcoming version of the book, you can request it here.  Be sure to add your name so that the author has some idea of how popular this request is.
