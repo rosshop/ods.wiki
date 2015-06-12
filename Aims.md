@@ -1,0 +1,1 @@
+This forked repo aims to modernize the c++ code of the book using the C++11 standard.
